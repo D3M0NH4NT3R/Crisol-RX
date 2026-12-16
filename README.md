@@ -28,7 +28,7 @@ Para configurar el archivo `crisol.json`, levantarlo en red con HTTPS o cifrar t
 
 ---
 
-## 🇺🇸 English
+## 🇬🇧 English
 
 Crisol-RX covers the whole engagement cycle —from the first finding to the final report— in a tool that fits in **a single file**: zero installation, zero dependencies and your data always with you.
 
